@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ExamHub - Exam Management</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f4f6ff, #ffffff);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navbar */
+        nav {
+            background: hwb(280 66% 0%);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        nav .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color:hsl(279, 56%, 51%);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: hsl(281, 64%, 84%);
+        }
+
+        /* Main Section */
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .main img {
+            width: 400px;
+            margin-bottom: 20px;
+        }
+
+        .main h1 {
+            font-size: 40px;
+            color:hsl(280, 59%, 50%);
+            margin-bottom: 10px;
+        }
+
+        .main p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            background: hsl(280, 59%, 50%);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            src: url(app.js);
+        }
+
+        .btn:hover {
+            background: hsl(280, 59%, 50%);
+        }
+
+        /* Footer */
+        footer {
+            background:hwb(280 51% 20%);
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .main h1 {
+                font-size: 26px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">ExamHub</div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="exam.html">Exams</a></li>
+            <li><a href="result.html">Results</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main">
+        <img src="logo.png.jpeg" alt="ExamHub Logo">
+        <h1>Welcome to Exam Hub</h1>
+        <p>Your smart examination management platform</p>
+        
+        <button class="btn" onclick="window.location.href='login.html'">Get Started</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 ExamHub. All rights reserved.
+    </footer>
+
+<script>
+function goToLogin() {
+    window.location.href = "login.html";
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
